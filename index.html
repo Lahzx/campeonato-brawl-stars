@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Campeonato de Brawl Stars</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#0f0c29,#302b63,#ff5cdf);
+  color:white;
+}
+
+header{
+  min-height:100vh;
+  background: url("https://wallpapercave.com/wp/wp1814812.jpg") center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.overlay{
+  background: rgba(0,0,0,0.75);
+  padding:50px;
+  border-radius:25px;
+  text-align:center;
+  animation: fadeIn 2s ease;
+}
+
+header h1{
+  font-size:3.5em;
+  color:#00f2ff;
+  text-shadow:0 0 15px #00f2ff;
+}
+
+header p{
+  font-size:1.3em;
+  margin:20px 0;
+}
+
+.btn{
+  display:inline-block;
+  padding:15px 40px;
+  background: linear-gradient(45deg,#00f2ff,#ff5cdf);
+  color:black;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:bold;
+  box-shadow:0 0 20px #ff5cdf;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 30px #00f2ff;
+}
+
+section{
+  padding:60px 10%;
+}
+
+h2{
+  text-align:center;
+  color:#ff5cdf;
+  margin-bottom:30px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background: rgba(255,255,255,0.1);
+  padding:30px;
+  border-radius:20px;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 25px rgba(255,92,223,0.8);
+}
+
+footer{
+  background:#020617;
+  text-align:center;
+  padding:20px;
+  color:#aaa;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:scale(0.8);}
+  to{opacity:1; transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="overlay">
+    <h1>Campeonato de Brawl Stars</h1>
+    <p>Mostre sua habilidade, enfrente outros jogadores e viva uma experiência competitiva incrível 🎮🔥</p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeHIxeh6V-kRxtCN154OCNgf3BZtR-WIyEsPwqIUg4v_L2YnQ/viewform" class="btn" target="_blank">Quero Participar</a>
+  </div>
+</header>
+
+<section>
+<h2>📋 Sobre o Campeonato</h2>
+<div class="grid">
+  <div class="card">
+    <p>
+      Este campeonato foi criado para reunir jogadores de Brawl Stars em um ambiente organizado,
+      divertido e competitivo, onde todos possam aprender e evoluir no jogo.
+    </p>
+  </div>
+  <div class="card">
+    <p>
+      As partidas serão organizadas de acordo com o nível e perfil dos jogadores,
+      garantindo confrontos justos e emocionantes.
+    </p>
+  </div>
+</div>
+</section>
+
+<section>
+<h2>🚀 Por que participar?</h2>
+<div class="grid">
+
+  <div class="card">
+    <h3>🎯 Melhorar suas habilidades</h3>
+    <p>Você vai aprender novas estratégias, modos de jogo e técnicas para evoluir no Brawl Stars.</p>
+  </div>
+
+  <div class="card">
+    <h3>🤝 Conhecer outros jogadores</h3>
+    <p>Faça amizades, monte equipes e jogue com pessoas que gostam do mesmo jogo que você.</p>
+  </div>
+
+  <div class="card">
+    <h3>🏆 Sentir a emoção da competição</h3>
+    <p>Viva a experiência de um campeonato de verdade, com organização e espírito esportivo.</p>
+  </div>
+
+  <div class="card">
+    <h3>🧠 Desenvolver raciocínio e trabalho em equipe</h3>
+    <p>O jogo ajuda a melhorar concentração, tomada de decisão e cooperação.</p>
+  </div>
+
+  <div class="card">
+    <h3>📜 Certificado ou reconhecimento</h3>
+    <p>Participar pode gerar reconhecimento e mostrar seu esforço e dedicação.</p>
+  </div>
+
+  <div class="card">
+    <h3>😎 Diversão garantida</h3>
+    <p>Além da competição, o principal objetivo é se divertir e aprender com a experiência.</p>
+  </div>
+
+</div>
+</section>
+
+<section>
+<h2>🔒 Privacidade e Segurança</h2>
+<div class="grid">
+  <div class="card">
+    <p>
+      Todas as informações fornecidas no formulário serão usadas apenas para a organização
+      do campeonato e não serão compartilhadas com terceiros.
+    </p>
+  </div>
+</div>
+</section>
+
+<section style="text-align:center;">
+<h2>🎮 Pronto para entrar no campeonato?</h2>
+<p style="margin-bottom:20px;">Clique no botão abaixo e faça sua inscrição agora:</p>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSeHIxeh6V-kRxtCN154OCNgf3BZtR-WIyEsPwqIUg4v_L2YnQ/viewform" class="btn" target="_blank">Inscrever-se</a>
+</section>
+
+<footer>
+<p>Campeonato de Brawl Stars © 2026 | Projeto Escolar</p>
+</footer>
+
+</body>
+</html>
